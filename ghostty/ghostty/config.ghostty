@@ -1,0 +1,51 @@
+# Ghostty config, ported from configs/alacritty/alacritty.toml.
+# Palette is the Tango set previously used in alacritty.
+
+# ===== Colors (alacritty [colors]) =====
+
+# [colors.primary] background
+background = #000000
+
+# alacritty did not set colors.primary.foreground, so this is the
+# alacritty >= 0.13 default (base16 classic dark). Ghostty's own default
+# is pure white, so set it explicitly to keep the same look.
+foreground = #d8d8d8
+
+# [colors.normal]
+palette = 0=#2E3436
+palette = 1=#CC0000
+palette = 2=#4E9A06
+palette = 3=#C4A000
+palette = 4=#3465A4
+palette = 5=#75507B
+palette = 6=#06989A
+palette = 7=#D3D7CF
+
+# [colors.bright]
+palette = 8=#555753
+palette = 9=#EF2929
+palette = 10=#8AE234
+palette = 11=#FCE94F
+palette = 12=#729FCF
+palette = 13=#AD7FA8
+palette = 14=#34E2E2
+palette = 15=#EEEEEC
+
+# [colors] draw_bold_text_with_bright_colors = true
+# (Ghostty >= 1.2; on older versions use: bold-is-bright = true)
+bold-color = bright
+
+# ===== Font (alacritty [font]) =====
+font-family = Hack
+font-size = 11
+
+# ===== Mouse (alacritty [mouse] hide_when_typing) =====
+mouse-hide-while-typing = true
+
+# ===== Scrolling (alacritty [scrolling] history = 0) =====
+# (Ghostty >= 1.4; on older versions the byte-based "scrollback-limit"
+# has a minimum of 1 MB, so exact "no scrollback" is not available there)
+scrollback-limit-lines = 0
+
+# ===== Window (alacritty [window] opacity) =====
+background-opacity = 0.8

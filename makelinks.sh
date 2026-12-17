@@ -25,6 +25,7 @@ if (( !is_darwin )); then
 	stow --dotfiles -t "$HOME/.config" mako
 fi
 stow --dotfiles -t "$HOME/.config" alacritty
+stow --dotfiles -t "$HOME/.config" ghostty
 stow --dotfiles -t "$HOME/.config" oh-my-zsh
 stow --dotfiles -t "$HOME/.config" docker
 stow --dotfiles -t "$HOME/.config" tmux-theme
