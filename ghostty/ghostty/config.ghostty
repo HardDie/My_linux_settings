@@ -49,3 +49,6 @@ scrollback-limit-lines = 0
 
 # ===== Window (alacritty [window] opacity) =====
 background-opacity = 0.8
+
+# ===== Close the Ghostty if bash/zsh session is closed =====
+quit-after-last-window-closed = true
